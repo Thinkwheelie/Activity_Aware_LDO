@@ -78,3 +78,12 @@ spectre run_v11_stb.scs +log v11_stb.log -format psfascii -raw psf_v11_stb
 ```
 
 *(Note: Proprietary PDK model files from `gpdk045` are excluded from this repository.)*
+
+## 6. Credits 
+
+
+Yash Sultania
+
+
+Abel B Aliyas
+
